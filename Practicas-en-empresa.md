@@ -9,3 +9,10 @@ Ya estamos proyectando cursillos de adaptación a las nuevas tecnologías para d
 Espero comentarios y todo tipo de sugerencias sobre mi proyecto. Nada será desdeñado. Y si puedo aportar algo a otros compañeros/as espero que me lo hagáis saber.😊 
 
 Os deseo buenas practicas de empresa !!  Y la posibilidad de quedarse en ellas !!!!!🤞🤞🤞 
+
+
+## 01/09/2021
+### Primer día de prácticas !!
+Buen ambiente en la oficina, quizá cuanta que ya conozco a todos los compañeros y compañeras, jeje. Y además son buena gente. 
+
+Ya tengo tarea para esta semana: Preparar mi proyecto para las prácticas; 'Servicio de asesoramiento a usuarios del municipio con problemas en la tramitación electrónica'. 
