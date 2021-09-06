@@ -28,3 +28,6 @@ Seguimos con el proyecto; además, y como tengo algo de tiempo, también voy pre
 Mi tutor sólo ha venido una vez a verme (debe estar liado preparando las actividades de la 'semana cultural' de La Virgen del Camino, del 10 al 18 de septiembre). 😉
  
 [Semana Cultural La Virgen del Camino 2021](https://www.lavirgendelcamino.info/wordpress/semana-cultural-2021/)
+
+## 06/09/2021 ##
+Seguimos con el proyecto. Hoy preparando una presentación de un posible curso que podríamos dar, relacionado con ello. Aunque he tenido que pelearme durante bastante rato con el pc que me ha tocado en la oficina (corre con windows 7... 😜).
