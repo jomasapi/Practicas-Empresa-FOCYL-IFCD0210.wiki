@@ -11,7 +11,7 @@ Espero comentarios y todo tipo de sugerencias sobre mi proyecto. Nada será desd
 Os deseo buenas practicas de empresa !!  Y la posibilidad de quedarse en ellas !!!!!🤞🤞🤞 
 
 
-***
+---
 
 
 ## 01/09/2021
@@ -24,6 +24,7 @@ Ya tengo tarea para esta semana: Preparar mi proyecto para las prácticas; 'Serv
 ### Segundo día de prácticas.
 Seguimos con el proyecto; además, y como tengo algo de tiempo, también voy preparando las pruebas para el puesto en la ULE.
 
-## 03/09/2021
-### Mi tutor sólo ha venido una vez a verme (debe estar liado preparando las actividades de la 'semana cultural' de La Virgen del Camino, del 10 al 18 de septiembre). 
+## 03/09/2021 ##
+Mi tutor sólo ha venido una vez a verme (debe estar liado preparando las actividades de la 'semana cultural' de La Virgen del Camino, del 10 al 18 de septiembre).
+ 
 [Semana Cultural La Virgen del Camino 2021](https://www.lavirgendelcamino.info/wordpress/semana-cultural-2021/)
