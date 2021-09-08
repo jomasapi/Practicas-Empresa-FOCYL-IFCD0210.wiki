@@ -31,3 +31,7 @@ Mi tutor sólo ha venido una vez a verme (debe estar liado preparando las activi
 
 ## 06/09/2021 ##
 Seguimos con el proyecto. Hoy preparando una presentación de un posible curso que podríamos dar, relacionado con ello. Aunque he tenido que pelearme durante bastante rato con el pc que me ha tocado en la oficina (corre con windows 7... 😜).
+
+## 07/09/2021 ##
+Terminada la preparación del proyecto. Ya estamos decidiendo fechas para impartir el primer cursito para mayores. Ahora voy preparando un PowerPoint para presentarlo en una proyección.
+
