@@ -35,3 +35,6 @@ Seguimos con el proyecto. Hoy preparando una presentación de un posible curso q
 ## 07/09/2021 ##
 Terminada la preparación del proyecto. Ya estamos decidiendo fechas para impartir el primer cursito para mayores. Ahora voy preparando un PowerPoint para presentarlo en una proyección.
 
+## 13/09/2021 ## 
+Todo listo para el día del curso, que será el próximo lunes. Mientras, hay que ir haciendo un modelo de base de datos para ello. Y ya tengo recuperados casi todos los archivos extraviados... 😃
+
