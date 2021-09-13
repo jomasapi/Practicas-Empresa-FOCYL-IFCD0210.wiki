@@ -1,4 +1,4 @@
-## Bienvenid@s a mi 'diario de practicas' del curso "Desarrollo de aplicaciones con tecnologías web" del FOCYL 2021. 
+## Bienvenid@s a mi 'diario de prácticas' del curso "Desarrollo de aplicaciones con tecnologías web" del FOCYL 2021. 
 
 ### Aquí iré subiendo algunos comentarios, archivos y enlaces sobre el progreso de mis practicas en el Ayuntamiento de Valverde de La Virgen. 😎
 
