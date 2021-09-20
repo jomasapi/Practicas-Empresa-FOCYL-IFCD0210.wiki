@@ -39,5 +39,5 @@ Terminada la preparación del proyecto. Ya estamos decidiendo fechas para impart
 Todo listo para el día del curso, que será el próximo lunes. Mientras, hay que ir haciendo un modelo de base de datos para ello. Y ya tengo recuperados casi todos los archivos extraviados... 😃
 
 ## 20/09/2021 ## 
-Otra semana más. Resuelto el problema con el pc. Preparado el cursillo, a la espera de confirmación de realizarlo. Y como ya tengo horarios y días de las clases de ajedrez, ahora hay que preparar las bases de datos de l@s alumn@s; así adelantamos trabajo.
+Otra semana más, y es la última (mañana terminan las prácticas). Resuelto el problema con el pc. Preparado el cursillo, a la espera de confirmación de realizarlo. Y como ya tengo horarios y días de las clases de ajedrez, ahora hay que preparar las bases de datos de l@s alumn@s; así adelantamos trabajo.
 
